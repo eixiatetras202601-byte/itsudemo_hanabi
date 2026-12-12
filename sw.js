@@ -2,7 +2,7 @@
    ネットワークへ出ていく通信はここにある同梱ファイルの取得だけで、
    外部サーバーへの送信・取得は一切行わない。
    ファイルを差し替えたときは CACHE の版数を上げること。 */
-var CACHE = 'hanabi-v1';
+var CACHE = 'hanabi-v2';
 var ASSETS = [
   './',
   './index.html',
